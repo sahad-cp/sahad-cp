@@ -1,185 +1,125 @@
+<!-- ===================== HEADER ===================== -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Muhammad%20Sahad&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Technical%20Lead&descAlignY=58&descSize=18" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Muhammad%20Sahad&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=22" width="100%" alt="header" />
+
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Technical+Lead;Backend+%26+API+Engineer;Building+Scalable+SaaS+Applications;Turning+Ideas+Into+Real+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sahad;Full+Stack+Developer;Django+%7C+React+%7C+Node+%7C+Bun;Building+CRMs+%26+Web+Apps;Open+for+freelance+work+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
+
 <br/>
-<img src="https://komarev.com/ghpvc/?username=sahad-cp&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
-<a href="mailto:sahadmanu4@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/sahad-cp">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://instagram.com/_s.a.h.a.d_c.p_">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+
+<img src="https://komarev.com/ghpvc/?username=sahad-cp&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
+<a href="https://github.com/sahad-cp?tab=followers"><img src="https://img.shields.io/github/followers/sahad-cp?style=for-the-badge&logo=github&color=2c5364" alt="followers" /></a>
+<a href="mailto:sahadmanu4@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-Freelance-success?style=for-the-badge&logo=gmail&logoColor=white" alt="hire me" /></a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```js
+const sahad = {
+  name: "Muhammad Sahad",
+  role: "Full Stack Developer",
+  location: "Kerala, India 🌴",
+  currentlyWorkingOn: "CRM 🧩",
+  currentlyLearning: "Next.js ⚡",
+  lookingToCollaborateOn: "Freelance projects 🤝",
+  askMeAbout: ["Django", "React", "Python", "MongoDB", "MySQL", "Express", "Hono", "Bun"],
+  funFact: "I am funny, so funny 😄",
+  reachMe: "sahadmanu4@gmail.com",
+};
+```
+
+- 🔭 Currently building a **CRM**
+- 🌱 Currently learning **Next.js**
+- 👯 Open to **freelance work**
+- 💬 Ask me about **Django, React, Python, MongoDB, MySQL, Express, Hono, Bun**
+- ⚡ Fun fact: **I am funny, so funny** 😎
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,nuxt,redux,tailwind,bootstrap&theme=dark" alt="frontend" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=python,django,flask,nodejs,express,nestjs,bun,go&theme=dark" alt="backend" />
+<img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white" alt="hono" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,firebase&theme=dark" alt="databases" />
+
+**Mobile & Desktop**
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,electron&theme=dark" alt="mobile" />
+
+**DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,bash,git,github,postman,figma,ai&theme=dark" alt="tools" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=sahad-cp&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahad-cp&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sahad-cp&theme=tokyonight&hide_border=true" alt="streak" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sahad-cp&theme=tokyonight" alt="profile details" />
+
+</div>
+
+### 📈 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sahad-cp&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph" />
+
+---
+
+## 🏆 Trophies
+
+<div align="center">
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=sahad-cp&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="trophies" />
 </a>
 </div>
 
-⸻
+---
 
-👨‍💻 About Me
-
-Hey! I’m Muhammad Sahad, a Full Stack Developer and Technical Lead passionate about building scalable, efficient, and user-friendly software solutions.
-
-I enjoy working across the entire development lifecycle — from designing databases and developing backend architectures to building modern interfaces and deploying applications to production servers.
-
-I’m particularly interested in building SaaS platforms, CRM systems, ERP solutions, business automation tools, and scalable web applications.
-
-* 🔭 Currently working on CRM, ERP & SaaS Applications
-* 💻 Experienced in Full Stack & Backend Development
-* ⚙️ Interested in System Architecture, API Design & DevOps
-* 🌱 Exploring advanced Next.js, Cloud & Scalable Architecture
-* 🤝 Open to interesting projects and freelance collaborations
-* 🚀 Always learning, building and experimenting with new technologies.
-
-“Great software isn’t just about writing code. It’s about solving real-world problems.”
-
-⸻
-
-🛠️ Tech Stack & Tools
-
-💻 Frontend Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nuxtjs,vue,tailwind,bootstrap,redux" />
-</p>
-
-⚙️ Backend Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,bun,python,django,flask,go" />
-</p>
-
-🗄️ Database & Storage
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,firebase,redis" />
-</p>
-
-🚀 DevOps & Infrastructure
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=linux,docker,nginx,aws,bash,git,github" />
-</p>
-
-🔧 Development Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=vscode,postman,figma,git,github" />
-</p>
-
-⸻
-
-🧰 What I Work On
-
-<table>
-<tr>
-<td width="50%">
-
-🎨 Frontend Development
-
-* Modern React Applications
-* Next.js & Nuxt.js
-* Responsive UI Development
-* TypeScript
-* Tailwind CSS
-
-</td>
-<td width="50%">
-
-⚙️ Backend Engineering
-
-* Node.js & Express
-* Bun & Hono
-* Python & Django
-* REST API Development
-* Authentication & Authorization
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-🗄️ Database Engineering
-
-* MongoDB
-* PostgreSQL
-* MySQL
-* Database Architecture
-* Query Optimization
-
-</td>
-<td width="50%">
-
-☁️ DevOps & Deployment
-
-* Linux Server Management
-* Docker & Docker Compose
-* Nginx Reverse Proxy
-* Systemd & PM2
-* Production Deployment
-
-</td>
-</tr>
-</table>
-
-⸻
-
-🚀 Featured Project Domains
-
-Domain	Description
-🎓 Academic Management	Institution, admission, student and fee management systems
-📊 CRM Applications	Lead management, sales pipelines, roles and permissions
-🏢 ERP Solutions	Business operations and workflow automation
-📦 Rental Management	Inventory, equipment tracking, bookings and barcode systems
-🔗 API Integrations	WhatsApp integrations and third-party services
-💼 SaaS Platforms	Scalable, multi-user business applications
-
-⸻
-
-📊 GitHub Statistics
+## 🌐 Connect With Me
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sahad-cp&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sahad-cp&theme=tokyonight&hide_border=true" />
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahad-cp&layout=compact&theme=tokyonight&hide_border=true" />
+
+<a href="mailto:sahadmanu4@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" /></a>
+<a href="https://instagram.com/_s.a.h.a.d_c.p_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" /></a>
+<a href="https://github.com/sahad-cp"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
+<a href="https://fb.com/muhammed.sahad"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="facebook" /></a>
+
 </div>
 
-⸻
-
-🏆 GitHub Achievements
+---
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=sahad-cp&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%" />
-</div>
 
-⸻
+### 💡 *"Talk is cheap. Show me the code."*
 
-📈 Contribution Activity
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sahad-cp&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</div>
-
-⸻
-
-🤝 Let’s Connect
-
-I’m always interested in connecting with developers, entrepreneurs and people building interesting products.
-
-<div align="center">
-<a href="mailto:sahadmanu4@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://instagram.com/_s.a.h.a.d_c.p_">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://github.com/sahad-cp">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-💡 Code. Build. Deploy. Repeat.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
 </div>
